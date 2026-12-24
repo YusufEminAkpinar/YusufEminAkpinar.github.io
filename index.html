@@ -3,108 +3,197 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PDF Tools — 100% Offline PDF Suite for Android</title>
-  <meta name="description" content="Merge, split, organize, edit, scan, compress, OCR, watermark, and protect PDFs 100% offline on Android. Your files never leave your device." />
+  <title>Yusuf Emin Akpinar — Mobile Apps &amp; Games</title>
+  <meta name="description" content="Official developer page of Yusuf Emin Akpinar. Creator of Ricochet Blast and PDF Tools for Android." />
   <style>
     :root {
-      --bg: #0f101a;
-      --card: #181a28;
+      --bg: #070a12;
+      --card: #111625;
+      --card-hover: #151c30;
       --border: rgba(255, 255, 255, 0.08);
       --text: #f3f4f6;
       --muted: #9ca3af;
-      --accent: #e53935;
+      --cyan: #00e5ff;
       --purple: #7c5dfa;
+      --red: #e53935;
+      --gold: #fbbf24;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
-      background: radial-gradient(circle at 15% 10%, rgba(124, 93, 250, 0.22), transparent 40%),
-                  radial-gradient(circle at 85% 90%, rgba(229, 57, 53, 0.18), transparent 40%),
-                  var(--bg);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(0, 229, 255, 0.14), transparent 38%),
+        radial-gradient(circle at 88% 12%, rgba(124, 93, 250, 0.16), transparent 40%),
+        radial-gradient(circle at 50% 95%, rgba(229, 57, 53, 0.12), transparent 42%),
+        var(--bg);
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
     }
     .wrap {
-      max-width: 920px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 48px 20px 64px;
     }
     .hero {
       text-align: center;
-      padding: 36px 20px 44px;
+      padding: 28px 16px 40px;
     }
     .badge {
       display: inline-block;
       padding: 6px 14px;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      background: rgba(255, 255, 255, 0.07);
+      background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border);
-      color: #e5e7eb;
-      margin-bottom: 18px;
+      color: #dbeafe;
+      margin-bottom: 16px;
     }
     h1 {
       font-size: clamp(2.1rem, 5vw, 3.1rem);
       margin: 0 0 12px;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
     }
     .subtitle {
-      max-width: 620px;
-      margin: 0 auto 28px;
+      max-width: 600px;
+      margin: 0 auto;
       color: var(--muted);
-      font-size: 1.08rem;
+      font-size: 1.06rem;
     }
-    .cta-row {
+    .section-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 12px 0 16px;
+    }
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .app-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
       display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .app-card:hover {
+      transform: translateY(-2px);
+      background: var(--card-hover);
+    }
+    .app-card.game:hover { border-color: rgba(0, 229, 255, 0.45); }
+    .app-card.utility:hover { border-color: rgba(229, 57, 53, 0.45); }
+    .app-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       gap: 12px;
-      justify-content: center;
+    }
+    .app-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+    .app-icon.game {
+      background: linear-gradient(135deg, rgba(0, 229, 255, 0.22), rgba(124, 93, 250, 0.28));
+      border: 1px solid rgba(0, 229, 255, 0.45);
+      color: #e0f2fe;
+    }
+    .app-icon.utility {
+      background: linear-gradient(135deg, rgba(229, 57, 53, 0.25), rgba(124, 93, 250, 0.25));
+      border: 1px solid rgba(229, 57, 53, 0.45);
+      color: #fee2e2;
+    }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: #e5e7eb;
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .tag.cyan {
+      color: #67e8f9;
+      border-color: rgba(0, 229, 255, 0.35);
+      background: rgba(0, 229, 255, 0.08);
+    }
+    .tag.green {
+      color: #6ee7b7;
+      border-color: rgba(16, 185, 129, 0.35);
+      background: rgba(16, 185, 129, 0.08);
+    }
+    .app-card h2 {
+      margin: 0;
+      font-size: 1.45rem;
+      letter-spacing: -0.015em;
+    }
+    .app-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .features {
+      margin: 2px 0 6px;
+      padding-left: 18px;
+      color: #d1d5db;
+      font-size: 0.9rem;
+    }
+    .features li { margin-bottom: 5px; }
+    .actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      gap: 10px;
       flex-wrap: wrap;
     }
     .btn {
       display: inline-block;
-      padding: 13px 24px;
-      border-radius: 12px;
+      padding: 10px 18px;
+      border-radius: 10px;
       font-weight: 700;
+      font-size: 0.9rem;
       text-decoration: none;
-      transition: transform 0.15s ease, opacity 0.15s ease;
+      transition: transform 0.14s ease, opacity 0.14s ease;
     }
-    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--purple));
+    .btn:hover { transform: translateY(-1px); opacity: 0.93; }
+    .btn-cyan {
+      background: linear-gradient(135deg, #06b6d4, var(--purple));
       color: #ffffff;
     }
-    .btn-secondary {
-      background: var(--card);
+    .btn-red {
+      background: linear-gradient(135deg, var(--red), var(--purple));
+      color: #ffffff;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.05);
       color: var(--text);
       border: 1px solid var(--border);
     }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin-top: 24px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-    }
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.05rem;
-      color: #ffffff;
-    }
-    .card p {
-      margin: 0;
+    .btn-disabled {
+      background: rgba(255, 255, 255, 0.04);
       color: var(--muted);
-      font-size: 0.94rem;
+      border: 1px solid var(--border);
+      cursor: default;
     }
+    .btn-disabled:hover { transform: none; opacity: 1; }
     footer {
       margin-top: 56px;
       padding-top: 24px;
@@ -119,48 +208,78 @@
       margin: 0 10px;
     }
     footer a:hover { text-decoration: underline; }
+    .footer-links { margin-top: 8px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header class="hero">
-      <div class="badge">100% Offline &bull; Zero Cloud Uploads</div>
-      <h1>PDF Tools for Android</h1>
+      <div class="badge">Indie Developer &bull; Android &amp; Games</div>
+      <h1>Yusuf Emin Akpinar</h1>
       <p class="subtitle">
-        A fast, native all-in-one PDF utility suite. Merge, split, organize, edit, scan,
-        compress, OCR, watermark, and password-protect PDFs directly on your device.
+        Building fast, focused mobile apps and neon arcade games with zero clutter.
       </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.yusufakpinar.pdftools" target="_blank" rel="noopener noreferrer">
-          Get it on Google Play
-        </a>
-        <a class="btn btn-secondary" href="privacy.html">
-          Privacy Policy
-        </a>
-      </div>
     </header>
 
-    <section class="grid">
-      <div class="card">
-        <h3>Organize &amp; Edit</h3>
-        <p>Merge, split, drag-and-drop reorder, rotate pages, or edit directly with whiteout, text annotations, and freehand drawing.</p>
-      </div>
-      <div class="card">
-        <h3>Convert &amp; On-Device OCR</h3>
-        <p>Scan documents from camera or gallery, extract text locally with OCR, convert PDF pages to JPG/PNG, and extract embedded images.</p>
-      </div>
-      <div class="card">
-        <h3>Optimize &amp; Protect</h3>
-        <p>Compress PDFs with smart presets, stamp live-preview watermarks, add page numbers, and encrypt or unlock password-protected files.</p>
-      </div>
+    <div class="section-label">Apps &amp; Games</div>
+
+    <section class="apps-grid">
+      <article class="app-card game">
+        <div class="app-top">
+          <div class="app-icon game">RB</div>
+          <span class="tag cyan">Arcade Game &bull; Testing</span>
+        </div>
+        <div>
+          <h2>Ricochet Blast</h2>
+          <p>
+            Bank shots behind shielded enemies for 4&times; gold backstabs, merge glowing
+            contraptions, and battle bosses across 150 waves.
+          </p>
+        </div>
+        <ul class="features">
+          <li>Directional shield flanking &amp; 4&times; rear weakspot crits</li>
+          <li>14-socket contraption grid with &starf;1&ndash;&starf;4 merges &amp; 15 hybrids</li>
+          <li>5 playable Masters &amp; permanent Hangar Workshop upgrades</li>
+        </ul>
+        <div class="actions">
+          <span class="btn btn-disabled">Coming Soon on Google Play</span>
+          <a class="btn btn-ghost" href="ricochet-blast-privacy.html">Privacy Policy</a>
+        </div>
+      </article>
+
+      <article class="app-card utility">
+        <div class="app-top">
+          <div class="app-icon utility">PDF</div>
+          <span class="tag green">Utility &bull; Live</span>
+        </div>
+        <div>
+          <h2>PDF Tools</h2>
+          <p>
+            A fast, native all-in-one PDF suite for Android. All document processing and OCR
+            run 100% offline directly on your device.
+          </p>
+        </div>
+        <ul class="features">
+          <li>Merge, split, reorder, rotate, annotate &amp; whiteout PDFs</li>
+          <li>Scan documents, convert to JPG/PNG &amp; run on-device OCR</li>
+          <li>Compress, watermark, encrypt &amp; unlock with zero uploads</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-red" href="https://play.google.com/store/apps/details?id=com.yusufakpinar.pdftools" target="_blank" rel="noopener noreferrer">
+            Get it on Google Play
+          </a>
+          <a class="btn btn-ghost" href="privacy.html">Privacy Policy</a>
+        </div>
+      </article>
     </section>
 
     <footer>
-      <p>
-        &copy; 2026 Yusuf Emin Akpinar &mdash;
-        <a href="privacy.html">Privacy Policy</a>
+      <div>&copy; 2026 Yusuf Emin Akpinar</div>
+      <div class="footer-links">
+        <a href="ricochet-blast-privacy.html">Ricochet Blast Privacy</a>
+        <a href="privacy.html">PDF Tools Privacy</a>
         <a href="app-ads.txt">app-ads.txt</a>
-      </p>
+      </div>
     </footer>
   </div>
 </body>
